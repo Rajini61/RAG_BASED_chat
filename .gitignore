@@ -1,0 +1,70 @@
+# =============================================================================
+# .gitignore — Files that should NOT be committed to GitHub
+# =============================================================================
+
+# ── Python Virtual Environments ───────────────────────────────────────────────
+backend/venv/
+venv/
+env/
+.venv/
+
+# ── Environment Variables (SECRETS — NEVER commit these!) ─────────────────────
+backend/.env
+.env
+*.env
+
+# ── Database Files ────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Uploaded Documents ────────────────────────────────────────────────────────
+# User-uploaded files should not be in version control
+backend/uploads/
+uploads/
+
+# ── FAISS Vector Stores ───────────────────────────────────────────────────────
+backend/vector_stores/
+vector_stores/
+
+# ── Python Cache Files ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ── Python Package Build ──────────────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── IDE & Editor Files ────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Node.js (Frontend) ────────────────────────────────────────────────────────
+frontend/node_modules/
+node_modules/
+
+# ── React Build Output ────────────────────────────────────────────────────────
+frontend/build/
+frontend/dist/
+
+# ── HuggingFace Model Cache (large files) ─────────────────────────────────────
+# Models are downloaded automatically on first run — no need to commit them
+.cache/huggingface/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/

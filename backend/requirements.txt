@@ -1,0 +1,53 @@
+# =============================================================================
+# requirements.txt — Python Package Dependencies
+# =============================================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Or, to install into the virtual environment:
+#   backend\venv\Scripts\pip install -r requirements.txt
+
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy>=2.0.0
+alembic>=1.10.0
+
+# ── Data Validation ───────────────────────────────────────────────────────────
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# ── Authentication & Security ─────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0
+# bcrypt is used directly. (passlib 1.7.x is incompatible with bcrypt 5.x.)
+bcrypt>=4.0.0
+
+# ── File Handling ─────────────────────────────────────────────────────────────
+python-multipart>=0.0.6
+aiofiles>=23.0.0
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Document Processing ───────────────────────────────────────────────────────
+pypdf>=3.0.0
+python-docx>=0.8.11
+
+# ── AI & RAG ─────────────────────────────────────────────────────────────────
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-groq>=0.1.0
+sentence-transformers>=2.2.0
+
+# ── Vector Database ───────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4
+
+# ── LLM Provider ─────────────────────────────────────────────────────────────
+groq>=0.4.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.0.0
+httpx>=0.24.0
+pytest-asyncio>=0.21.0
